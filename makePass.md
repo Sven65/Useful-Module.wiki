@@ -3,6 +3,7 @@ makePass(length, options); // Generates a password with length characters. Optio
 ```
 
 Valid options
+
 | Option | Does |
 |--------|------|
 | caps | Adds A-Z |
