@@ -15,3 +15,13 @@
 ### String functions
 
 [htmlEsc](https://github.com/Sven65/Useful-Module/wiki/htmlEsc)
+
+[remNum](https://github.com/Sven65/Useful-Module/wiki/remNum)
+
+[remSpace](https://github.com/Sven65/Useful-Module/wiki/remSpace)
+
+[caesarShift](https://github.com/Sven65/Useful-Module/wiki/caesarShift)
+
+### Other
+
+[Changelog](https://github.com/Sven65/Useful-Module/wiki/changelog)
